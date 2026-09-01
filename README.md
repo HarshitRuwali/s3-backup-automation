@@ -1,5 +1,16 @@
 # s3-backup-automation
 
+> [!IMPORTANT]
+> **This repository is archived and read-only. It has moved.**
+>
+> Development continues in
+> **[HarshitRuwali/homelab-infra](https://github.com/HarshitRuwali/homelab-infra)**,
+> where this project now lives under [`s3-backup/`](https://github.com/HarshitRuwali/homelab-infra/tree/master/s3-backup).
+>
+> The complete `master` history was merged there with `git subtree`, so every
+> commit here is preserved with its original author, date, and SHA. A commit
+> link into this repository still resolves in the new one.
+
 Nightly off-site backup of the **Immich** and **Nextcloud** data on the HDD to
 **Amazon S3**, so a drive failure costs you a weekend rather than a decade of
 photos.
